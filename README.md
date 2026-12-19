@@ -1,31 +1,23 @@
-<h1 align="center">Hi 👋, I'm Sergej.</h1>
-<h3 align="center">Software engineer who cares about the craft.</h3>
+<h1 align="center">Hi, I'm Sergej.</h1>
+<h3 align="center">Software engineer who cares about the craft.<br/>I design systems and direct AI agents; taste and judgment are the part I keep.</h3>
 
-## About me
+## Projects
 
-* 🏢 I work full-time as a software engineer in logistics at [Otto Group one.O](https://www.og1o.com/).
-* 🌱 Currently learning ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) and ![Go](https://img.shields.io/badge/go-00ADD8?style=flat&logo=go&logoColor=white).
-* ⌨️ Slowly migrating my muscle memory to Vim — IntelliJ still wins most days.
-* 💬 Pronouns: He/Him.
+### [Pokebox](https://pokebox.lopatkin.net/)
+Head-tracked holographic Pokémon cards. Tilt your head and the holo shimmer follows. Built with Three.js and off-axis projection.
+
+## How I work
+
+* My favorite harnesses are [Claude Code](https://claude.com/product/claude-code), and [Ultimate](https://github.com/HazAT/ultimate), with agents that plan, build and review in parallel.
+* For ops I run containers with Docker and [Portainer](https://www.portainer.io/), deployed through GitOps.
+* By day I coordinate processes and robots in logistics using AI, at [Otto Group one.O](https://www.og1o.com/).
 
 ## Tech stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,spring,vue,htmx,tailwind" />
+    <img src="https://skillicons.dev/icons?i=java,spring,python,vue,docker,gcp" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=maven,gradle,jenkins,git,gitlab,idea" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=docker,gcp,linux,grafana,apple,bash" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=postman,obsidian" />
+    <img src="assets/agents.svg" alt="Claude Code, Copilot CLI, Ultimate" />
   </a>
 </p>
-
-## Projects
-
-* ✨ [**Pokebox**](https://pokebox.lopatkin.net/) — head-tracked holographic effects that bring Pokémon cards to life: tilt your head, watch the holo shimmer follow.
-
-## Find me
-
-* 🐙 [GitHub](https://github.com/selop)
